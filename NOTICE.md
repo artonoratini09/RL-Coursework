@@ -11,4 +11,4 @@ Environment, partner zoo and training scripts: https://github.com/assistive-auto
 The rest of `src/`, and the notebooks.
 
 ## AI assistance
-Claude (Anthropic) was used to write code for the preference probe, adaptation check and experiment D, to find an error in the task/preference calculation, to organise this repository, and to assemble and launch the experiment D run. [TO COMPLETE: any other tool or use, including who wrote which pipeline code, and model versions.]
+Claude (Anthropic) was used to write code for the preference probe, adaptation check and experiment D, to find an error in the task/preference calculation, to organise this repository, and to assemble and launch the experiment D run. 

@@ -1,0 +1,46 @@
+{
+  "cell": "ccac_hidden",
+  "context_mode": "blank",
+  "eval_seed": 0,
+  "episodes": 32,
+  "seeds": 5,
+  "n_ckpts": 3,
+  "updates": [
+    234,
+    244,
+    254
+  ],
+  "weights_file": "/kaggle/working/runs/ccac_hidden/all_params.safetensors",
+  "weights_sha256": "cb1ae22674438723a38010d4cc6b06a9d1088a3fcce1c57ac4a1422f7c3ac994",
+  "jax": "0.8.0",
+  "devices": [
+    "cuda:0"
+  ],
+  "elapsed_seconds": 981.9904036521912,
+  "sets": {
+    "seen": {
+      "n_partners_in_pool": 5,
+      "algorithms": [
+        "IPPO",
+        "MASAC"
+      ],
+      "repro_check": {
+        "reference_file": "/kaggle/working/runs/ccac_hidden/train_returns.npy",
+        "available": true
+      }
+    },
+    "heldout": {
+      "n_partners_in_pool": 625,
+      "algorithms": [
+        "IPPO",
+        "MAPPO",
+        "MASAC"
+      ],
+      "repro_check": {
+        "reference_file": "/kaggle/working/runs/ccac_hidden/test_returns.npy",
+        "available": true
+      }
+    }
+  },
+  "note": "preference-term sums exclude the terminal step (env resets metrics on done)"
+}

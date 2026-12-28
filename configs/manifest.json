@@ -1,0 +1,132 @@
+{
+  "schema": "aht_ccac_2x2_table9/v3",
+  "experiment": "AHT_CCAC_2x2_Table9",
+  "repository": {
+    "url": "https://github.com/assistive-autonomy/assistax.git",
+    "commit": "058d2f73a689dd84cb320c7c50f3bd5d58f4e172"
+  },
+  "zoo": {
+    "url": "https://huggingface.co/datasets/leohink/assistax-zoo/resolve/main/zoo.tar.gz",
+    "n_configs": 6300,
+    "n_params": 6300
+  },
+  "table9": {
+    "LR": 0.000334,
+    "UPDATE_EPOCHS": 8,
+    "NUM_MINIBATCHES": 16,
+    "CLIP_EPS": 0.169,
+    "ENT_COEF": 0.00161,
+    "NUM_STEPS": 64
+  },
+  "budget": {
+    "total_timesteps": 16646144,
+    "num_envs": 1024,
+    "num_steps": 64,
+    "num_updates": 254,
+    "effective_timesteps": 16646144,
+    "seeds": 5,
+    "seed0": 0
+  },
+  "evaluation": {
+    "episodes": 32,
+    "seed": 0,
+    "score_every_n_updates": 10,
+    "expected_eval_updates": [
+      4,
+      14,
+      24,
+      34,
+      44,
+      54,
+      64,
+      74,
+      84,
+      94,
+      104,
+      114,
+      124,
+      134,
+      144,
+      154,
+      164,
+      174,
+      184,
+      194,
+      204,
+      214,
+      224,
+      234,
+      244,
+      254
+    ],
+    "headline": {
+      "primary": "final scored checkpoint",
+      "robustness": "mean of last 3 scored checkpoints"
+    },
+    "gpu_env_capacity": 6400
+  },
+  "split": {
+    "num_extreme": 5,
+    "role": "train",
+    "mode": "single",
+    "column": "w_speed",
+    "end": "max",
+    "partner_algorithms": [
+      "IPPO",
+      "MAPPO",
+      "MASAC"
+    ],
+    "expected_seen": 5,
+    "expected_heldout": 625
+  },
+  "ccac": {
+    "history_length": 8,
+    "context_dim": 32,
+    "context_hidden_dim": 64
+  },
+  "cells": {
+    "ppo_visible": {
+      "algorithm": "PPO",
+      "hide_preferences": false,
+      "expected_actor_input_dim": 49
+    },
+    "ppo_hidden": {
+      "algorithm": "PPO",
+      "hide_preferences": true,
+      "expected_actor_input_dim": 42
+    },
+    "ccac_visible": {
+      "algorithm": "CCAC",
+      "hide_preferences": false,
+      "expected_actor_input_dim": 81
+    },
+    "ccac_hidden": {
+      "algorithm": "CCAC",
+      "hide_preferences": true,
+      "expected_actor_input_dim": 74
+    }
+  },
+  "tiny": {
+    "total_timesteps": 393216,
+    "num_updates": 6,
+    "score_every_n_updates": 2,
+    "expected_eval_updates": [
+      2,
+      4,
+      6
+    ]
+  },
+  "paper_reference": {
+    "timesteps": 40000000,
+    "seeds": 16,
+    "eval_episodes": 64,
+    "num_envs": 1024
+  },
+  "scaled_down_statement": [
+    "5 seeds (paper: 16)",
+    "16.7M steps (paper: 40M)",
+    "32 evaluation episodes (paper: 64)",
+    "checkpoints scored every 10th update (measurement resolution, identical in all cells)",
+    "Table 9 hyperparameters reused for CCAC, not retuned"
+  ]
+}

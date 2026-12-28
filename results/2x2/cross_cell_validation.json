@@ -1,0 +1,47 @@
+[
+  {
+    "check": "same partner split in every cell",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "same zoo index in every cell",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "same patched driver in every cell",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "same repository commit in every cell",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "same manifest in every cell",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "same Table 9 values in every cell",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "same scored checkpoints in every cell",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "paired evaluation: identical partner per eval episode (seen)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "paired evaluation: identical partner per eval episode (heldout)",
+    "status": "PASS",
+    "detail": ""
+  }
+]

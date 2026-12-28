@@ -1,0 +1,7 @@
+[2026-12-20 19:50:44,805][root][INFO] - Using JAX default device: cuda:0.
+[2026-12-20 19:50:46,106][root][INFO] - Using JAX default device: cuda:0.
+[2026-12-20 19:50:47,174][root][INFO] - Using JAX default device: cuda:0.
+[2026-12-20 23:43:01,810][root][INFO] - Using JAX default device: cuda:0.
+[2026-12-20 23:43:02,231][root][INFO] - Using JAX default device: cuda:0.
+[2026-12-20 23:43:23,174][root][INFO] - Using JAX default device: cuda:0.
+[2026-12-20 23:57:05,945][root][INFO] - Using JAX default device: cuda:0.

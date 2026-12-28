@@ -1,0 +1,21 @@
+{
+ "RUN_COMPLETE.txt": "37a40f08d8548dba289b9b0bb35bcf63b359f6d37ee86044ebc6b6da080b9ec1",
+ "all_params.safetensors": "29708f32bc46fea28ba7dc499cb1f07496ca6c6a23e41bdc29718b1962fc1be8",
+ "eval_updates.npy": "a68ac0e955253b625db7c05ccd8b75421923b8b02d97190e903afedafd0c6200",
+ "final_params.safetensors": "434c4587086ee8924c0ae0b56af0ea8697326d0f6d32681b38feac714e54329c",
+ "hyperparameters_used.json": "0ed9b87faf6fd97dae8841eeece34cd542ba6033edfbade0b8fe64af955cc935",
+ "metrics.npy": "86797bc75b8e00ab3169c0c029276073295a539ee3e940ff8bb42d0fb2223504",
+ "nvidia_smi.txt": "1078b3294367ea2f09a076ad5fa81d7260426f66fcda581d882ed142d8eb682f",
+ "partner_split.json": "9a622f370d61bac14f6857737fba8f330167f3f07beca2366be02fd47476e54c",
+ "ppo_aht_patched.log": "52a34fe5a77c32ddfcac39c0d9e9e5eb21488edf5d105ee56b3c92d42d62443f",
+ "ppo_aht_patched.py": "386344a8d719b44d42ede4081989e2ccb5b2421fd1ea0d8bbf7ff6587b003e65",
+ "pref_breakdown.meta.json": "c1ca72ff5ce5df14f02e9ae9b0cdd0e6fa418e900d81bff35844ef189b5059e0",
+ "pref_breakdown.npz": "feef53f51d13ab4add21974702e27e91adece4d92cf6da8981ecf556b398bf97",
+ "run_note.md": "363044823bb05db05d54f0b7c2fdc6c57e391659453c1b0de7fd70cafb426018",
+ "run_record.json": "76edbf8270ca42e43cbcb9dd6d89d9d27979e0dfaaaf574204fab8a7e9440584",
+ "test_returns.npy": "2d1f341e733a9e7e9fdaec60de12332f74a740516a1d4e591836baed97f1b6d3",
+ "train_returns.npy": "9bb22636acef3c73355ff1d7932f1b1677ebc1cf42fb36089337cc4ec10a8485",
+ "train_timing.json": "e0b2d2977366694e0d8c2a397a5ed92361c75f32c87a1ea741f52c683ea67832",
+ "training.log": "d0dc293e2ff28c81e865f22bd98507f6997866eed6753b53fc2c7053eeab22b1",
+ "validation.json": "d7123029c05b28fa7a1914243a7aaf9aa13f8a0d5d476a04c2df9dce2c39fe14"
+}

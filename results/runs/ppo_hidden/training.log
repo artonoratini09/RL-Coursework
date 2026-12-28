@@ -1,0 +1,76 @@
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+Using: Feedforward Networks with No Parameter Sharing
+Partner preference values hidden from the robot
+Starting Ad Hoc Teamwork training with 16646144 timesteps
+Num environments: 1024
+Num seeds: 5
+Environment: scratchitch
+Zoo path: /kaggle/tmp/assistax/zoo
+Training algorithm: PPO
+Partner algorithms: ['IPPO', 'MAPPO', 'MASAC']
+Loading zoo and selecting diverse partners...
+Found 210 IPPO partners
+Found 210 MAPPO partners
+Found 210 MASAC partners
+Creating train/test splits for generalization evaluation...
+Total partners across all algorithms: 630
+  Single mode: column=w_speed, end=max, selected 5 agents
+  Extreme split (single): selected 5 extreme, 625 remainder
+Extreme split: 5 extreme agents -> train set
+ IPPO: 2 train, 208 test partners
+ MAPPO: 0 train, 210 test partners
+ MASAC: 3 train, 207 test partners
+Training against 5 diverse partners
+Testing against 625 unseen partners
+Starting Ad Hoc Teamwork training...
+[2026-12-20 19:50:44,805][root][INFO] - Using JAX default device: cuda:0.
+/kaggle/tmp/assistax/.venv-gpu/lib/python3.11/site-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+[2026-12-20 19:50:46,106][root][INFO] - Using JAX default device: cuda:0.
+/kaggle/tmp/assistax/.venv-gpu/lib/python3.11/site-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+Num updates: 254
+Env: scratchitch
+[2026-12-20 19:50:47,174][root][INFO] - Using JAX default device: cuda:0.
+/kaggle/tmp/assistax/.venv-gpu/lib/python3.11/site-packages/jax/_src/abstract_arrays.py:135: RuntimeWarning: overflow encountered in cast
+  return literals.TypedNdArray(np.asarray(x, dtype), weak_type=False)
+E1220 19:55:15.979734     252 slow_operation_alarm.cc:73] 
+********************************
+[Compiling module jit_train for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+E1220 19:55:53.302151     225 slow_operation_alarm.cc:140] The operation took 2m37.322529743s
+
+********************************
+[Compiling module jit_train for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+Saving training results...
+Saving and uploading model parameters...
+  Saved all_params.safetensors
+  Saved robot.safetensors
+wandb: Adding directory to artifact (/tmp/tmpq6sa1j_m)... Done. 0.5s
+Model parameters uploaded to wandb successfully!
+Setting up generalization evaluation...
+[2026-12-20 23:43:01,810][root][INFO] - Using JAX default device: cuda:0.
+/kaggle/tmp/assistax/.venv-gpu/lib/python3.11/site-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+[2026-12-20 23:43:02,231][root][INFO] - Using JAX default device: cuda:0.
+/kaggle/tmp/assistax/.venv-gpu/lib/python3.11/site-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+Running dual evaluation (train vs test partners)...
+Evaluating against training partners...
+
+Train partner evaluation:   0%|          | 0/1 [00:00<?, ?it/s][2026-12-20 23:43:23,174][root][INFO] - Using JAX default device: cuda:0.
+/kaggle/tmp/assistax/.venv-gpu/lib/python3.11/site-packages/jax/_src/abstract_arrays.py:135: RuntimeWarning: overflow encountered in cast
+  return literals.TypedNdArray(np.asarray(x, dtype), weak_type=False)
+
+Train partner evaluation: 100%|██████████| 1/1 [13:42<00:00, 822.04s/it]
+Train partner evaluation: 100%|██████████| 1/1 [13:42<00:00, 822.04s/it]
+Evaluating against test partners (zero-shot coordination)...
+
+Test partner evaluation:   0%|          | 0/1 [00:00<?, ?it/s][2026-12-20 23:57:05,945][root][INFO] - Using JAX default device: cuda:0.
+
+Test partner evaluation: 100%|██████████| 1/1 [15:04<00:00, 904.10s/it]
+Test partner evaluation: 100%|██████████| 1/1 [15:04<00:00, 904.10s/it]
+Computing performance metrics...
+Seen: 924.78 | Held-out: 774.92

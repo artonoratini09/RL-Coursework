@@ -1,0 +1,237 @@
+[
+  {
+    "check": "updates x steps x envs == total timesteps",
+    "status": "PASS",
+    "detail": "{'total_timesteps': 16646144, 'num_envs': 1024, 'num_steps': 64, 'num_updates': 254, 'effective_timesteps': 16646144, 'seeds': 5, 'seed0': 0}"
+  },
+  {
+    "check": "num_steps equals Table 9 NUM_STEPS",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "batch divisible by minibatches",
+    "status": "PASS",
+    "detail": "65536 / 16 = 4096.0"
+  },
+  {
+    "check": "scored checkpoints include the final update",
+    "status": "PASS",
+    "detail": "[234, 244, 254]"
+  },
+  {
+    "check": "hidden cells expect 42 robot inputs, visible 49 (PPO)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "repository at pinned commit",
+    "status": "PASS",
+    "detail": "058d2f73a689dd84cb320c7c50f3bd5d58f4e172"
+  },
+  {
+    "check": "repository has no tracked modifications",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "repo ppo_aht.py present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "driver patch applies cleanly (all anchors found once)",
+    "status": "PASS",
+    "detail": "582 lines"
+  },
+  {
+    "check": "ippo_ccac.py available",
+    "status": "PASS",
+    "detail": "/kaggle/tmp/assistax/assistax/baselines/IPPO/ippo_ccac.py"
+  },
+  {
+    "check": "ippo_ccac.py defines build_network_input",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "ippo_ccac.py defines get_ccac_dimensions",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "ippo_ccac.py defines CCACActorCritic",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "ippo_ccac.py defines make_train",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "ippo_ccac.py defines make_evaluation",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "ippo_ccac.py defines EvalInfoLogConfig",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "ippo_ccac.py defines append_history",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "ippo_ccac.py does not append preference values itself",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "CCAC default history_length == manifest",
+    "status": "PASS",
+    "detail": "8 vs 8"
+  },
+  {
+    "check": "CCAC default context_dim == manifest",
+    "status": "PASS",
+    "detail": "32 vs 32"
+  },
+  {
+    "check": "CCAC default context_hidden_dim == manifest",
+    "status": "PASS",
+    "detail": "64 vs 64"
+  },
+  {
+    "check": "CCAC file sha256 recorded",
+    "status": "PASS",
+    "detail": "3a57a5e894bcada6"
+  },
+  {
+    "check": "preference term 'speed_pref_reward' is exposed as an env metric",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "preference term 'force_pref_reward' is exposed as an env metric",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "preference term 'touch_penalty_reward' is exposed as an env metric",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "preference term 'total_pref_reward' is exposed as an env metric",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "preference term 'pref_raw_speed' is exposed as an env metric",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "preference term 'pref_raw_force' is exposed as an env metric",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "partner chosen via reset_agent_index (per episode reset, not per environment)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "LoadAgentWrapper exposes _num_pref_obs",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "ippo_ff_nps exposes EvalInfoLogConfig.env_metrics",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "PPO actor first layer is unnamed Dense_0 (validator reads it)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "Hydra composition ppo_visible",
+    "status": "PASS",
+    "detail": "updates=254"
+  },
+  {
+    "check": "Hydra composition ppo_visible (tiny)",
+    "status": "PASS",
+    "detail": "updates=6"
+  },
+  {
+    "check": "Hydra composition ppo_hidden",
+    "status": "PASS",
+    "detail": "updates=254"
+  },
+  {
+    "check": "Hydra composition ppo_hidden (tiny)",
+    "status": "PASS",
+    "detail": "updates=6"
+  },
+  {
+    "check": "Hydra composition ccac_visible",
+    "status": "PASS",
+    "detail": "updates=254"
+  },
+  {
+    "check": "Hydra composition ccac_visible (tiny)",
+    "status": "PASS",
+    "detail": "updates=6"
+  },
+  {
+    "check": "Hydra composition ccac_hidden",
+    "status": "PASS",
+    "detail": "updates=254"
+  },
+  {
+    "check": "Hydra composition ccac_hidden (tiny)",
+    "status": "PASS",
+    "detail": "updates=6"
+  },
+  {
+    "check": "zoo file counts",
+    "status": "PASS",
+    "detail": "6300 configs, 6300 params"
+  },
+  {
+    "check": "partner split sizes",
+    "status": "PASS",
+    "detail": "seen=5 heldout=625"
+  },
+  {
+    "check": "seen partners are the 5 highest w_speed",
+    "status": "PASS",
+    "detail": "min seen 0.777 >= max held-out 0.767"
+  },
+  {
+    "check": "no partner is both seen and held-out",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "imports (jax, flax, optax, safetensors, pandas)",
+    "status": "PASS",
+    "detail": "jax 0.8.0"
+  },
+  {
+    "check": "JAX uses exactly one GPU",
+    "status": "PASS",
+    "detail": "gpu [CudaDevice(id=0)]"
+  },
+  {
+    "check": "free disk space",
+    "status": "PASS",
+    "detail": "20.9 GB free (need about 20)"
+  }
+]

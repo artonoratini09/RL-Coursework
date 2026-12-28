@@ -10,8 +10,8 @@ See `NOTICE.md` for what comes from Assistax and what is new.
 | `src/aht/` | Pipeline, evaluation and analysis modules (one folder because they import each other) |
 | `src/analysis/` | Adaptation check and preference probe, copied from the notebooks |
 | `notebooks/` | Kaggle notebooks used to produce results; `exploratory/` holds earlier work |
-| `configs/` | Run manifest |
-| `results/` | Result tables (partial, see below) |
+| `configs/` | Run manifest and reference files |
+| `results/` | `2x2/` tables and figures, `experiment_d/`, `probe/`, `runs/<cell>/` run records |
 
 ## Running
 1. On Kaggle (Tesla T4, internet on), open `notebooks/full-pipeline.ipynb`.
@@ -22,8 +22,6 @@ The notebooks write their own copies of the modules when run. The copy of `analy
 
 `pilot-trial.ipynb` is an earlier pilot.
 
-## Not yet included
-- Run folders (metrics, returns, hyperparameters, partner split).
-- `breakdown_*.csv`, `probe_*.csv`, `adaptation.csv`, `analysis_report.json`, figures.
-- `pref_probe (2).py`, used by `preference-prediction.ipynb`.
-- Model weights and the partner zoo (too large; link to be added).
+## Not included
+- Model weights (`*.safetensors`) and the partner zoo (size).
+- Saved probe trajectories (`traj_*.npz`).
